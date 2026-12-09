@@ -1,6 +1,6 @@
 ## Manisha Shetty
 
-Python developer in London. I design and build business-critical trading and risk systems for fixed income and commodities, from straight-through processing to risk reporting.
+Python developer Fintech
 
 ### What's here
 
