@@ -8,3 +8,7 @@ Python developer Fintech
 - **[FinBytes](https://mish-codes.github.io/FinBytes/)**: my technical blog on Python internals, such as concurrency and the GIL, plus design and finance. Source: [FinBytes](https://github.com/mish-codes/FinBytes).
 
 My CV is the home page of [QuantLabs](https://quantlabs.streamlit.app/).
+
+### Tools I use
+
+Python · pandas · NumPy · FastAPI · pytest · Streamlit · Plotly · GitHub Actions
