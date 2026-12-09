@@ -1,6 +1,6 @@
 ## Manisha Shetty
 
-Python developer Fintech
+Python developer · fintech
 
 ### What's here
 
