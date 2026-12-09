@@ -11,4 +11,4 @@ My CV is the home page of [QuantLabs](https://quantlabs.streamlit.app/).
 
 ### Tools I use
 
-Python · pandas · NumPy · FastAPI · SQLAlchemy · PostgreSQL · pytest · Streamlit · Plotly · Docker · AWS (Lambda, S3, RDS) · Terraform · GitHub Actions
+Python · pandas · NumPy · FastAPI · pytest · Streamlit · Plotly · GitHub Actions
